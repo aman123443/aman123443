@@ -47,6 +47,11 @@
 
 ## 📈 Recent Activity
 <!--START_SECTION:activity-->
+1. ❌ Merged PR [#3](https://github.com/Bluebenz-Business/BranchDemo/pull/3) in [Bluebenz-Business/BranchDemo](https://github.com/Bluebenz-Business/BranchDemo)
+2. 💪 Opened PR [#3](https://github.com/Bluebenz-Business/BranchDemo/pull/3) in [Bluebenz-Business/BranchDemo](https://github.com/Bluebenz-Business/BranchDemo)
+3. ❌ Merged PR [#2](https://github.com/BueBenz-BU/BranchDemo-/pull/2) in [BueBenz-BU/BranchDemo-](https://github.com/BueBenz-BU/BranchDemo-)
+4. 💪 Opened PR [#2](https://github.com/BueBenz-BU/BranchDemo-/pull/2) in [BueBenz-BU/BranchDemo-](https://github.com/BueBenz-BU/BranchDemo-)
+5. ❌ Merged PR [#1](https://github.com/BueBenz-BU/BranchDemo-/pull/1) in [BueBenz-BU/BranchDemo-](https://github.com/BueBenz-BU/BranchDemo-)
 <!--END_SECTION:activity-->
 
 ---
